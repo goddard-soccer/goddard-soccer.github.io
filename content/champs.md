@@ -19,7 +19,7 @@ The first official year of GSL after the COVID shutdown, and probably the best c
 </video>
 
 ### 2024
-Sort of a short year with such an immediate turn around after the Fall championship of 2023. Green was strong all (half/Spring) season but Red with Brandon handily won the championship 5-0 in an "any given sunday" sort of game. Added new tables, new nets, starting doing "league balls" given all the pear tree popping...
+Sort of a short year with such an immediate turn around after the Fall championship of 2023. Green was strong all (half/Spring) season but Red with Brandon handily won the championship 5-0 in an "any given sunday" sort of game. Added new tables, new nets, started doing "league balls" given all the pear tree popping...
 <img class="rounded w-100" src="/images/champs/2024-champs.webp" />
 
 ### 2024 - 2025
@@ -27,7 +27,7 @@ Orange was strong all year and Red made a strong final push to make the champion
 <img class="rounded w-100" src="/images/champs/2025-champs.webp" />
 
 ### 2025 - 2026
-Orange led most of the year until red took over with Brandon in the Spring, Purple made a heroic comeback and it was tied between Green/Purple/Orange at the end before Green pulled away. Green won the championship with an overwhelmingly complete team. Played against Capital Hill Parents League and Applied Physics Lab, won both 3-0 and 6-4 respectively. Tracked expenses and wrote tons of guides/checklists for running the league/website/etc. Dropped price to $30 per season and made interns free.
+Orange led most of the year until Red took over with Brandon in the Spring, Purple made a heroic comeback and it was tied between Green/Purple/Orange at the end before Green pulled away. Green won the championship with an overwhelmingly complete team. Played against Capitol Hill Parents League and Applied Physics Lab, won both 3-0 and 6-4 respectively. Tracked expenses and wrote tons of guides/checklists for running the league/website/etc. Dropped price to $30 per season and made interns free.
 <img class="rounded w-100" src="/images/champs/2026-champs.webp" />
 
 ### 2026 - 2027

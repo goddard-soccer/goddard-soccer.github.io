@@ -1,38 +1,12 @@
 {% component standings() %}
-{% set data = load_data(path="data/schedule.csv", format="csv") %}
 {% set_global table = [] %}
 {% for team in ["Orange", "Green", "Red", "Purple"] %}
-    {% set_global w = 0 %}
-    {% set_global d = 0 %}
-    {% set_global l = 0 %}
-    {% set_global gf = 0 %}
-    {% set_global ga = 0 %}
-    {% for row in data.records %}
-        {% if row[0] == "Break" or row[3] == "" or row[4] == "" %}{% continue %}{% endif %}
-        {% set hp = row[3] | split(pat="(") %}
-        {% set ap = row[4] | split(pat="(") %}
-        {% set hs = hp[0] | trim | int %}
-        {% set as_ = ap[0] | trim | int %}
-        {% if row[1] == team %}
-            {% set pf = hs %}
-            {% set pa = as_ %}
-        {% elif row[2] == team %}
-            {% set pf = as_ %}
-            {% set pa = hs %}
-        {% else %}
-            {% continue %}
-        {% endif %}
-        {% set_global gf = gf + pf %}
-        {% set_global ga = ga + pa %}
-        {% if pf > pa %}
-            {% set_global w = w + 1 %}
-        {% elif pf < pa %}
-            {% set_global l = l + 1 %}
-        {% else %}
-            {% set_global d = d + 1 %}
-        {% endif %}
-    {% endfor %}
+    {% set s = <stats team={team} /> %}
+    {% set s = s | trim | split(pat=",") %}
+    {% set w = s[0] | int %}{% set d = s[1] | int %}{% set l = s[2] | int %}
+    {% set gf = s[3] | int %}{% set ga = s[4] | int %}
     {% set pts = w * 3 + d %}
+    {# Sort by points, then goal differential, then goals for #}
     {% set key = 0 - (pts * 1000000 + (gf - ga + 1000) * 1000 + gf) %}
     {% set_global table = [...table, {"team": team, "w": w, "d": d, "l": l, "pts": pts, "gf": gf, "ga": ga, "gd": gf - ga, "key": key}] %}
 {% endfor %}

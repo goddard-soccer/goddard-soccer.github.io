@@ -1,8 +1,8 @@
----
-layout: page
-title: Mow
-permalink: /mow/
----
++++
+title = "Mow"
+path = "mow"
+template = "page.html"
++++
 
 <div class="card mt-3 bg-theme">
 <div class="card-header text-center bg-light"><h5>Mowing Guide</h5></div>
@@ -20,7 +20,7 @@ permalink: /mow/
 - Just keep the throttle lever all the way up, should already be there, need it there to mow
 - Also ignore the left side lever for mower deck height, leave it all the way up at 4"
 - To start blades, pull the yellow knob up
-- I recommend just doing a counter-clockwise spiral, its about as efficient as it gets, and that way you're never mowing over the already cut excess
+- I recommend just doing a counter-clockwise spiral, it's about as efficient as it gets, and that way you're never mowing over the already cut excess
 - I slow down a bit on super dense areas to let the mower spit out the grass fast enough, probably no such patches left since I mowed last week
 
 ### Storing
@@ -35,7 +35,7 @@ permalink: /mow/
 <div class="card-header text-center bg-light"><h5>Toro Timecutter SS 5425 (2015)</h5></div>
 <div class="card-body text-light">
 
-### Maintanence
+### Maintenance
 - August 2026
     - Brought back online after at least 3 years of sitting
     - Pumped up tires
@@ -43,7 +43,7 @@ permalink: /mow/
     - Lots of starter fluid
 - September 2026
     - Right rear transaxle was squeaking
-    - Idler pulley radially sheered
+    - Idler pulley radially sheared
         - Used crappy composite one
     - Drive belt idler pulley replaced
 - October 2026
@@ -73,11 +73,11 @@ permalink: /mow/
 <div class="card-header text-center bg-light"><h5>John Deere E140</h5></div>
 <div class="card-body text-light">
 
-### Maintanence
+### Maintenance
 - April 2026
     - AGM 430 CC battery installed
 - June 2026
-    - Mower belt pulley sheered
+    - Mower belt pulley sheared
         - Replaced all mower deck pulleys
 - September 2026
     - Locked up, flywheel won't spin

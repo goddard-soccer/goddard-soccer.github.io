@@ -1,8 +1,8 @@
----
-layout: page
-title: Rules
-permalink: /rules/
----
++++
+title = "Rules"
+path = "rules"
+template = "page.html"
++++
 
 <div class="card mt-3 bg-theme">
 <div class="card-header text-center bg-light"><h5>Constitution</h5></div>
@@ -182,7 +182,7 @@ The baseline for the season is for players and teams, led by team captains, to s
 
 ## 2. GAME TIME/FORFEITS
 1. Game time is 5:15 PM.
-2. Each team must have at least 7 players to start a full-field game (see Section 4.2 for minimal participation options).
+2. Each team must have at least 7 players to start a full-field game (see Section 6 for minimal participation options).
 3. Game time is forfeit time. Please don’t forfeit; your teammates and opponents count on you to have a full team and a competitive game.
 4. To respect everyone’s schedule, we strongly suggest arriving at the field 15 minutes before game time for stretching, changing, etc., since games must start on time.
 

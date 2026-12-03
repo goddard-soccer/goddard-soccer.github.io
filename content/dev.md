@@ -31,7 +31,7 @@ template = "page.html"
     <a type="button" class="btn bg-button m-2" href="http://www.goddardsoccer.com">Old Site</a>
     <a type="button" class="btn bg-button m-2" href="https://github.com/goddard-soccer/goddard-soccer.github.io">Github Repo</a>
     <a type="button" class="btn bg-button m-2" href="https://github.com/tlee753/tlee753.github.io">tlee753</a>
-        <a type="button" class="btn bg-button m-2" href="/guide">Guide</a>
+    <a type="button" class="btn bg-button m-2" href="/guide">Guide</a>
     <a type="button" class="btn bg-button m-2" href="/demo">404</a>
 </div>
 </div>

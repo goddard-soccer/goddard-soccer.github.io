@@ -2,7 +2,7 @@
 let hue = 0;
 function rainbowCycle() {
     for (let i = 0; i < 8; i++) {
-        val = (hue + 1 + i*45) % 360;
+        const val = (hue + 1 + i*45) % 360;
         document.getElementById('star'+ i).style.fill = `hsl(${val}, 100%, 50%)`;
     }
     hue++;
@@ -17,7 +17,6 @@ document.addEventListener("DOMContentLoaded", function () {
 // Sound clips
 const sound = new Audio();
 function playSound(filename) {
-    console.log("Playing song: " + filename);
     sound.src = "/audio/" + filename + ".mp3";
     sound.play();
 }
@@ -30,13 +29,13 @@ const bfacts = [
     ["Brandon doesn't think Shania Twain is the greatest country singer of all time.", 3],
     ["Brandon puts one chopstick in each hand and uses the wide end.", 3],
     ["Brandon doesn't like dogs because they \"want to hang out too much\".", 3],
-    ["Brandon thinks Allie should have stayed with Lon instead choosing Noah.", 4],
+    ["Brandon thinks Allie should have stayed with Lon instead of choosing Noah.", 4],
     ["Brandon tapes every Dane Cook stand up routine on his VCR.", 2],
     ["Brandon can't pronounce basic words like \"water\" and \"Florida\".", 3],
     ["Brandon totaled a car in a driveway.", 5],
-    ["Brandon thinks we should move the nation's capitol to Des Moines.", 3],
+    ["Brandon thinks we should move the nation's capital to Des Moines.", 3],
     ["Brandon was glad Jeopardy moved on from Alex Trebek.", 4],
-    ["Brandon celebrates on Harambe rememberance day.", 3],
+    ["Brandon celebrates on Harambe remembrance day.", 3],
     ["Brandon shuffles playing cards face up.", 4],
     ["Brandon holds computer mice with two hands.", 2],
     ["Brandon complains that Sesame Street \"isn't political enough\".", 4],
@@ -53,13 +52,13 @@ const bfacts = [
     ["Brandon is happy the polar ice caps are melting so that \"Santa has no home\".", 4],
     ["Brandon advocates against the installation of wheelchair accessibility ramps.", 3],
     ["Brandon licks his fingers after every cheeseball, but only when sharing.", 4],
-    ["Brandon was caught trying to sabatoge a Super Soaker manufacturing plant.", 2],
+    ["Brandon was caught trying to sabotage a Super Soaker manufacturing plant.", 2],
     ["Brandon taxidermies deer legs to \"trample his neighbor's flower garden without arousing suspicion\".", 5],
     ["Brandon once brought a ladle to a knife fight.", 2],
     ["Brandon thinks the Golgi apparatus is the powerhouse of the cell.", 2],
     ["Brandon loves Dreamworks Madagascar but doesn't even know the name of the zebra.", 4],
     ["Brandon hallucinated a new chess piece, like a queen that can only move one square.", 3],
-    ["Brandon claims to have a black belt, but its from the boy's department at Kohls.", 4],
+    ["Brandon claims to have a black belt, but it's from the boy's department at Kohl's.", 4],
     ["Brandon only knows the dry cereal guy living on Drury Lane.", 4],
     ["Brandon has invented 17 forms of metastatic cancer to date.", 1],
     ["Brandon believes Napoleon's Russian campaign was a strategic masterclass.", 2],
@@ -70,17 +69,17 @@ const bfacts = [
     ["Brandon pretends to know McLovin's last name.", 3],
     ["Brandon buys two gallons of 2% milk and mixes them because he only drinks 4%.", 4],
     ["Brandon is an avid cubic-Neptuner.", 2],
-    ["Brandon considers Nickleback's 2nd album, The State, to be more \"sensual \" than Curb, their 1st.", 2],
+    ["Brandon considers Nickelback's 2nd album, The State, to be more \"sensual\" than Curb, their 1st.", 2],
     ["Brandon thinks the prime meridian is latitudinal.", 3],
     ["Brandon wanted to be a debt collector specifically for \"impoverished single mothers\".", 4],
     ["Brandon once said the Shrek soundtrack is \"like no cap pretty mid skibidi rizzler\".", 1],
-    ["Brandon brings wire cutters to karoke night because he doesn't like how excited people get.", 1],
+    ["Brandon brings wire cutters to karaoke night because he doesn't like how excited people get.", 1],
     ["Brandon lives in a reality based in object impermanence.", 4],
     ["Brandon once received a speeding ticket for driving in an elementary school hallway.", 4],
     ["Brandon files complaints if the flight attendant isn't there within 20 seconds.", 4],
     ["Brandon thinks he is impervious to the Dunning-Kruger effect.", 4],
     ["Brandon has multiple bans from the Twilight subreddit for being a Team Edward ultra.", 3],
-    ["Brandon says Gilgamesh from Virgil's The Odyssey is the most Kafkaesque Shakesperean character.", 1],
+    ["Brandon says Gilgamesh from Virgil's The Odyssey is the most Kafkaesque Shakespearean character.", 1],
     ["Brandon wants bird watching to require a commercial license.", 3],
     ["Brandon refers to his coworkers as \"chat\" during online meetings.", 2],
     ["Brandon only puts cream cheese in the hole of his bagels.", 1],
@@ -107,6 +106,8 @@ const bfacts = [
 ];
 
 function bfactGen() {
-    bfactsInt = Math.floor(Math.random() * bfacts.length);
-    document.getElementById("bfact").innerHTML = 'Fact #' + (bfactsInt+1) + '<br>' + bfacts[bfactsInt][0] + '<br><h2>' + '★'.repeat(bfacts[bfactsInt][1]) + '</h2>';
+    const i = Math.floor(Math.random() * bfacts.length);
+    const [fact, stars] = bfacts[i];
+    document.getElementById("bfact").innerHTML = 'Fact #' + (i + 1) + '<br>' + fact;
+    document.getElementById("bstars").textContent = '★'.repeat(stars);
 }

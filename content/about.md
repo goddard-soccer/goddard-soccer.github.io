@@ -23,7 +23,7 @@ The Goddard Soccer League was founded with the sole purpose of providing soccer 
 
 <!-- begin row 2 -->
 <div class="row">
-    <div class="col-md-6 mt-3 align-items-stretch">
+    <div class="col-md-6 mt-3">
         <div class="card bg-theme">
             <div class="card-header text-center bg-light">
                 <h5>Officers</h5>
@@ -36,18 +36,22 @@ The Goddard Soccer League was founded with the sole purpose of providing soccer 
                     </tr>
                     <tr>
                         <td class="bg-light">Vice President</td>
-                        <td class="bg-light">Keegan O'Conner</td>
+                        <td class="bg-light">Keegan O'Connor</td>
                     </tr>
                     <tr>
                         <td class="bg-light">Secretary</td>
                         <td class="bg-light">Dayne Ford</td>
                     </tr>
                     <tr>
-                        <td class="bg-light">Field Chairman</td>
+                        <td class="bg-light">Treasurer</td>
                         <td class="bg-light">Could be you! 😎😘😜</td>
                     </tr>
                     <tr>
-                        <td class="bg-light">Advertiser</td>
+                        <td class="bg-light">Facilities Chairman</td>
+                        <td class="bg-light">Could be you! 😎😘😜</td>
+                    </tr>
+                    <tr>
+                        <td class="bg-light">Technical Chairman</td>
                         <td class="bg-light">Could be you! 😎😘😜</td>
                     </tr>
                 </table>
@@ -70,7 +74,7 @@ The Goddard Soccer League was founded with the sole purpose of providing soccer 
                 </div>
                 <div class="row">
                     <div class="col-md-6 mt-3">
-                        <a type="button" class="btn bg-button" href="mailto:nasagoddardsoccer@gmail.com">Send an Email</a>
+                        <a type="button" class="btn bg-button" href="mailto:{{ config.extra.email }}">Send an Email</a>
                     </div>
                     <div class="col-md-6 mt-3">
                         <a type="button" class="btn bg-button" href="https://forms.gle/nuXHqbBGspMXCWq59">Sign Up Form</a>

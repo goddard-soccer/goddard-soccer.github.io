@@ -13,7 +13,7 @@ template = "page.html"
     - gas: 42
     - paint: 150
     - mower pulleys: 35
-    - ferilizer: 200
+    - fertilizer: 200
     - goalie gloves: 150
     - core aerator: 40
     - tent: 200
