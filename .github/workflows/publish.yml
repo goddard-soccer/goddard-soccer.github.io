@@ -1,5 +1,9 @@
 name: Publish Github Pages
-on: push
+on:
+  push:
+  schedule:
+    # Rebuild every Saturday at 8:00 AM UTC so Next Games stays current
+    - cron: '0 8 * * 6'
 jobs:
   build:
     runs-on: ubuntu-latest
